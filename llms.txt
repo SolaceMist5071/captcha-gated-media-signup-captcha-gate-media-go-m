@@ -1,0 +1,19 @@
+# captcha-gated-media-signup-captcha-gate-media-go-m
+
+> A small Go service that verifies captcha before media creator signup.
+
+## What this repository proves
+
+User outcome: Shows a server-side captcha decision connected to asset ingestion and creator delivery.
+Use case: media signup protection
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: go
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc/v1`
+
+Infrai capabilities used: captcha.verify
+Runnable entry points: `main.go`
+Verification sources: `media_signup_test.go`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
